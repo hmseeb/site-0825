@@ -37,6 +37,7 @@ body{
 }
 
 img{max-width:100%;height:auto;display:block;}
+picture{display:block;}
 
 h1,h2,h3{font-family:var(--font-head);font-weight:800;line-height:1.08;letter-spacing:-0.02em;margin:0 0 .5em;}
 .nowrap{white-space:nowrap;}
@@ -151,6 +152,7 @@ a{color:var(--action-dark);}
 @media (min-width:760px){
   .room-grid{grid-template-columns:repeat(3,1fr);gap:22px;}
   .room-lead{grid-column:span 3;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);}
+  .room-lead picture{height:100%;}
   .room-lead img{width:100%;height:100%;aspect-ratio:16/10;object-fit:cover;}
   .room-lead .room-body{display:flex;flex-direction:column;justify-content:center;padding:20px 22px 24px;}
   .room-lead h3{font-size:1.7rem;font-family:var(--font-head);font-weight:800;letter-spacing:-0.02em;}

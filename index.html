@@ -14,7 +14,6 @@
 <link rel="apple-touch-icon" href="favicon.png">
 
 
-<link rel="preconnect" href="https://images.pexels.com" crossorigin>
 <style data-gsb-fonts>
 /* latin */
 @font-face {
@@ -66,7 +65,16 @@
 </style>
 <link rel="preload" href="/assets/gsb/fonts/poppins-latin-6d11d743bc.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/gsb/fonts/open-sans-latin-b68160c933.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" imagesrcset="https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=940&w=1400 1400w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="/assets/gsb/fonts/poppins-latin-cb726212d5.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/gsb/fonts/poppins-latin-179f97ec02.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(min-width: 700px)" fetchpriority="high"
+      href="/assets/gsb/img/hero-wide-1400w.webp"
+      imagesrcset="/assets/gsb/img/hero-wide-900w.webp 900w, /assets/gsb/img/hero-wide-1400w.webp 1400w, /assets/gsb/img/hero-wide-1800w.webp 1800w"
+      imagesizes="100vw">
+<link rel="preload" as="image" media="(max-width: 699.98px)" fetchpriority="high"
+      href="/assets/gsb/img/hero-narrow-600w.webp"
+      imagesrcset="/assets/gsb/img/hero-narrow-360w.webp 360w, /assets/gsb/img/hero-narrow-600w.webp 600w"
+      imagesizes="100vw">
 <link rel="preload" as="style" href="styles.css">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -98,10 +106,15 @@
   </section>
 
   <div class="hero-photo">
-    <img src="https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-         srcset="https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/8583877/pexels-photo-8583877.jpeg?auto=compress&cs=tinysrgb&h=940&w=1400 1400w"
-         sizes="100vw" width="1400" height="933" fetchpriority="high" decoding="async"
-         alt="Oak floor boards in a bay-window room with daylight falling across the grain">
+    <picture>
+      <source media="(min-width: 700px)"
+              srcset="/assets/gsb/img/hero-wide-900w.webp 900w, /assets/gsb/img/hero-wide-1400w.webp 1400w, /assets/gsb/img/hero-wide-1800w.webp 1800w"
+              sizes="100vw" width="1400" height="420">
+      <img src="/assets/gsb/img/hero-narrow-600w.webp"
+           srcset="/assets/gsb/img/hero-narrow-360w.webp 360w, /assets/gsb/img/hero-narrow-600w.webp 600w"
+           sizes="100vw" width="600" height="300" fetchpriority="high" decoding="async"
+           alt="Oak floor boards in a bay-window room with daylight falling across the grain">
+    </picture>
   </div>
 
   <section class="strip" aria-labelledby="basics">
@@ -132,40 +145,64 @@
       </div>
       <div class="room-grid">
         <article class="room room-lead">
-          <img src="https://images.pexels.com/photos/8584020/pexels-photo-8584020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-               srcset="https://images.pexels.com/photos/8584020/pexels-photo-8584020.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/8584020/pexels-photo-8584020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-               sizes="(min-width: 900px) 55vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-               alt="Living room with a fireplace, sofa and wood floor">
+          <picture>
+            <source media="(min-width: 760px)"
+                    srcset="/assets/gsb/img/living-400w.webp 400w, /assets/gsb/img/living-600w.webp 600w, /assets/gsb/img/living-1140w.webp 1140w"
+                    sizes="(min-width: 1220px) 570px, calc(50vw - 24px)">
+            <img src="/assets/gsb/img/living-480w.webp"
+                 srcset="/assets/gsb/img/living-320w.webp 320w, /assets/gsb/img/living-480w.webp 480w"
+                 sizes="calc(100vw - 40px)"
+                 width="480" height="300" loading="lazy" decoding="async"
+                 alt="Living room with a fireplace, sofa and wood floor">
+          </picture>
           <div class="room-body">
             <h3>Living rooms and family rooms</h3>
             <p>The big open ones, usually with furniture to move and a doorway or two to cut around.</p>
           </div>
         </article>
         <article class="room">
-          <img src="https://images.pexels.com/photos/4682144/pexels-photo-4682144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-               srcset="https://images.pexels.com/photos/4682144/pexels-photo-4682144.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/4682144/pexels-photo-4682144.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-               sizes="(min-width: 900px) 30vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-               alt="Sunlit bedroom with a wooden bed, nightstand and oak floor">
+          <picture>
+            <source media="(min-width: 760px)"
+                    srcset="/assets/gsb/img/bedroom-400w.webp 400w, /assets/gsb/img/bedroom-760w.webp 760w"
+                    sizes="(min-width: 1220px) 366px, calc(33.33vw - 28px)">
+            <img src="/assets/gsb/img/bedroom-480w.webp"
+                 srcset="/assets/gsb/img/bedroom-320w.webp 320w, /assets/gsb/img/bedroom-480w.webp 480w"
+                 sizes="calc(100vw - 40px)"
+                 width="480" height="300" loading="lazy" decoding="async"
+                 alt="Sunlit bedroom with a wooden bed, nightstand and oak floor">
+          </picture>
           <div class="room-body">
             <h3>Bedrooms</h3>
             <p>Square footage is easy to pace off here — rough is fine.</p>
           </div>
         </article>
         <article class="room">
-          <img src="https://images.pexels.com/photos/36511374/pexels-photo-36511374.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-               srcset="https://images.pexels.com/photos/36511374/pexels-photo-36511374.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/36511374/pexels-photo-36511374.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-               sizes="(min-width: 900px) 30vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-               alt="Kitchen with white cabinets and an island over an oak floor">
+          <picture>
+            <source media="(min-width: 760px)"
+                    srcset="/assets/gsb/img/kitchen-400w.webp 400w, /assets/gsb/img/kitchen-760w.webp 760w"
+                    sizes="(min-width: 1220px) 366px, calc(33.33vw - 28px)">
+            <img src="/assets/gsb/img/kitchen-480w.webp"
+                 srcset="/assets/gsb/img/kitchen-320w.webp 320w, /assets/gsb/img/kitchen-480w.webp 480w"
+                 sizes="calc(100vw - 40px)"
+                 width="480" height="300" loading="lazy" decoding="async"
+                 alt="Kitchen with white cabinets and an island over an oak floor">
+          </picture>
           <div class="room-body">
             <h3>Kitchens</h3>
             <p>Appliances and cabinet edges mean more cutting. Mention what's in there.</p>
           </div>
         </article>
         <article class="room">
-          <img src="https://images.pexels.com/photos/3935325/pexels-photo-3935325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-               srcset="https://images.pexels.com/photos/3935325/pexels-photo-3935325.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/3935325/pexels-photo-3935325.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-               sizes="(min-width: 900px) 30vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-               alt="Entryway and hallway with wood flooring beside a staircase">
+          <picture>
+            <source media="(min-width: 760px)"
+                    srcset="/assets/gsb/img/hallway-400w.webp 400w, /assets/gsb/img/hallway-760w.webp 760w"
+                    sizes="(min-width: 1220px) 366px, calc(33.33vw - 28px)">
+            <img src="/assets/gsb/img/hallway-480w.webp"
+                 srcset="/assets/gsb/img/hallway-320w.webp 320w, /assets/gsb/img/hallway-480w.webp 480w"
+                 sizes="calc(100vw - 40px)"
+                 width="480" height="300" loading="lazy" decoding="async"
+                 alt="Entryway and hallway with wood flooring beside a staircase">
+          </picture>
           <div class="room-body">
             <h3>Hallways and entries</h3>
             <p>Narrow runs that everybody walks on. Tell us how far it goes.</p>
@@ -181,10 +218,16 @@
   <section class="split" aria-labelledby="work-h">
     <div class="wrap split-inner">
       <div class="split-media">
-        <img src="https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-             srcset="https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-             sizes="(min-width: 900px) 48vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-             alt="Hands tapping a floor board into place with a mallet">
+        <picture>
+          <source media="(min-width: 760px)"
+                  srcset="/assets/gsb/img/fitting-600w.webp 600w, /assets/gsb/img/fitting-900w.webp 900w, /assets/gsb/img/fitting-1200w.webp 1200w"
+                  sizes="(min-width: 1220px) 556px, (min-width: 900px) calc(51vw - 48px), calc(100vw - 40px)">
+          <img src="/assets/gsb/img/fitting-560w.webp"
+               srcset="/assets/gsb/img/fitting-400w.webp 400w, /assets/gsb/img/fitting-560w.webp 560w"
+               sizes="calc(100vw - 40px)"
+               width="560" height="387" loading="lazy" decoding="async"
+               alt="Hands tapping a floor board into place with a mallet">
+        </picture>
       </div>
       <div class="split-copy">
         <h2 id="work-h">Boards go down one row at a time</h2>
@@ -228,10 +271,16 @@
         <p>Furniture back where it belongs, light across the boards, kids and dogs walking on it the same afternoon. The floor is the thing you see every day — it's worth getting the install right.</p>
       </div>
       <div class="feature-media">
-        <img src="https://images.pexels.com/photos/19966784/pexels-photo-19966784.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-             srcset="https://images.pexels.com/photos/19966784/pexels-photo-19966784.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/19966784/pexels-photo-19966784.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-             sizes="(min-width: 900px) 52vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-             alt="Lived-in living room with a sofa, low table and an oak floor in daylight">
+        <picture>
+          <source media="(min-width: 760px)"
+                  srcset="/assets/gsb/img/room-done-600w.webp 600w, /assets/gsb/img/room-done-900w.webp 900w, /assets/gsb/img/room-done-1180w.webp 1180w"
+                  sizes="(min-width: 1220px) 581px, (min-width: 900px) calc(53.5vw - 50px), calc(100vw - 40px)">
+          <img src="/assets/gsb/img/room-done-480w.webp"
+               srcset="/assets/gsb/img/room-done-320w.webp 320w, /assets/gsb/img/room-done-480w.webp 480w"
+               sizes="calc(100vw - 40px)"
+               width="480" height="300" loading="lazy" decoding="async"
+               alt="Lived-in living room with a sofa, low table and an oak floor in daylight">
+        </picture>
       </div>
     </div>
   </section>
@@ -257,11 +306,16 @@
           <li>A preferred date, if you have one in mind</li>
           <li>Anything else you want us to know about the job</li>
         </ul>
-        <img class="prep-photo"
-             src="https://images.pexels.com/photos/4048078/pexels-photo-4048078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
-             srcset="https://images.pexels.com/photos/4048078/pexels-photo-4048078.jpeg?auto=compress&cs=tinysrgb&h=650&w=940 940w, https://images.pexels.com/photos/4048078/pexels-photo-4048078.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940 1880w"
-             sizes="(min-width: 900px) 44vw, 92vw" width="940" height="650" loading="lazy" decoding="async"
-             alt="Tape measure pulled out across a wood floor">
+        <picture>
+          <source media="(min-width: 760px)"
+                  srcset="/assets/gsb/img/measure-560w.webp 560w, /assets/gsb/img/measure-900w.webp 900w, /assets/gsb/img/measure-1120w.webp 1120w"
+                  sizes="(min-width: 1220px) 542px, (min-width: 900px) calc(50vw - 48px), calc(100vw - 40px)">
+          <img class="prep-photo" src="/assets/gsb/img/measure-560w.webp"
+               srcset="/assets/gsb/img/measure-400w.webp 400w, /assets/gsb/img/measure-560w.webp 560w"
+               sizes="calc(100vw - 40px)"
+               width="560" height="267" loading="lazy" decoding="async"
+               alt="Tape measure pulled out across a wood floor">
+        </picture>
       </div>
 
       <div class="form-card">
